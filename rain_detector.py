@@ -7,7 +7,6 @@ import os
 
 load_dotenv()
 
-# ---------------- CONFIGURATION ----------------
 
 API_KEY = os.getenv("API_KEY")
 CITY = os.getenv("CITY")
@@ -18,7 +17,6 @@ APP_PASSWORD = os.getenv("APP_PASSWORD")
 RECEIVER_EMAIL = os.getenv("RECEIVER_EMAIL")
 
 
-# ------------------------------------------------
 
 
 def umbrellaReminder():
